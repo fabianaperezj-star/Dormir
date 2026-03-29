@@ -1,0 +1,30 @@
+h2 {
+    color: rgb(197, 146, 224);
+    font-family: "Georgia", serif;
+}
+
+h1 {
+    color: rgb(163, 116, 189);
+    font-family: "Georgia", serif;
+}
+
+body {
+    color: rgb(129, 120, 135);
+}
+
+body {
+    background-color: rgb(250, 240, 250);
+}
+
+
+.card{
+    margin-top: 30px;
+}
+
+footer{
+    padding: 20px;
+    margin-top: 50px;
+    text-align: center;
+    background-color: rgb(191, 127, 216);
+    color: white;
+}
